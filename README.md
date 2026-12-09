@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Vaidik Chitwar · Forward Deployed Engineer · Python, FastAPI, React, and PostgreSQL" width="100%" />
+  <img src="./assets/tech-logo-grid.png" alt="Technology logos for my programming, cloud, data, and testing stack" width="100%" />
 </p>
 
 > [!NOTE]
